@@ -154,8 +154,10 @@ const SearchRide = () => {
                 <div key={ride._id} className="ride-card">
                   <div className="ride-header">
                     <div className="driver-info">
-                      <h3>{ride.creator.fullName}</h3>
-                      <span className="gender-badge">{ride.creator.gender}</span>
+                      {/* <h3>{ride.creator.fullName}</h3> */}
+                      <h3>{ride.creator?.fullName || "Unknown Driver"}</h3>
+
+                      <span className="gender-badge">{ride.creator?.gender || "N/A"}</span>
                     </div>
                     <div className="match-score">
                       <span className="score-label">Match</span>
